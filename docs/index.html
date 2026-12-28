@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#101111">
+  <title>TagEm | Online photo tag simulation</title>
+  <meta name="description" content="Play a single-player online simulation of TagEm. Find your target, take a simulated photo and review tags against three fictional players.">
+  <link rel="stylesheet" href="game.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap row">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 11V5q0-3 3-3h6m10 0h6q3 0 3 3v6m0 10v6q0 3-3 3h-6M11 30H5q-3 0-3-3v-6"/><circle cx="16" cy="16" r="6"/></svg>Tag<span>Em</span></div>
+  <span class="demo">ONLINE SIMULATION</span>
+  <button data-do="help" class="plain" aria-label="How to play" id="help"></button>
+  <div class="profile"><span class="face p0"></span>Alex</div>
+</div></header>
+<main class="wrap" id="app"><noscript>Turn on JavaScript to play this online simulation.</noscript></main>
+<footer class="wrap" id="privacy">Simulated players, photos and locations. No camera or GPS access.</footer>
+<dialog aria-labelledby="dialogTitle"></dialog>
+</body></html>
