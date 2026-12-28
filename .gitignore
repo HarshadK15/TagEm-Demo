@@ -1,0 +1,16 @@
+.env
+.env.*
+.gitconfig
+.emergent/
+node_modules/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.log
+*.pem
+*.key
+.DS_Store
